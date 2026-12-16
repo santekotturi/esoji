@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>esoji privacy policy</title>
-<meta name="description" content="What esoji for Mac and iPhone does with your photos and data: it keeps them on your device, collects nothing and tracks nothing.">
+<meta name="description" content="What esoji for Mac, iPhone and iPad does with your photos and data: it keeps them on your device, collects nothing and tracks nothing.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://santekotturi.github.io/esoji/privacy.html">
 <link rel="icon" href="og-icon.png">
@@ -32,7 +32,7 @@
 <body>
 <main>
   <h1>Privacy policy</h1>
-  <p class="updated">esoji for Mac and iPhone · Updated November 22, 2026</p>
+  <p class="updated">esoji for Mac, iPhone and iPad · Updated December 16, 2026</p>
 
   <p class="lede">esoji works on your photos on your own device. It has no account, no servers of its own, no
   analytics and no tracking. Nobody, including its developer, receives your photos or anything esoji works out from
@@ -45,9 +45,16 @@
 
   <h2>What leaves your device</h2>
   <ul>
-    <li><b>The model download.</b> The first time, esoji downloads its search model (about 470 MB on iPhone, about
-      3 GB on Mac) from Hugging Face (huggingface.co). This is a plain file download; it sends nothing about you or
-      your photos. Hugging Face, like any website, sees the request's IP address.</li>
+    <li><b>Search model.</b> With your approval, the iPhone and iPad App Store app downloads its model
+      (about 471 MB unpacked) through Apple’s Background Assets service. The Mac app and development builds
+      download from Hugging Face. A download service receives network information such as your IP address.
+      The request contains no photos, searches or face data.</li>
+    <li><b>Place search (iPhone and iPad).</b> If you turn on Settings → Places, esoji sends a place name from
+      your search to Apple Maps to find the area to search. It does not send the rest of your query or the
+      coordinates of your photos. Results are cached locally. Turn the setting off to stop new lookups.
+      Apple’s handling is described in <a href="https://www.apple.com/legal/privacy/data/en/apple-maps/">Maps &amp; Privacy</a>.</li>
+    <li><b>Photos and sharing.</b> Apple Photos may fetch items from iCloud and sync library changes to
+      your other devices. When you use Share, the system sends the items you choose to the destination you select.</li>
     <li><b>Update check (Mac only).</b> At most once a day, the Mac app asks GitHub for its latest public release,
       with an <code>esoji/&lt;version&gt;</code> User-Agent and nothing about you or your photos. You can turn it off
       in Settings → Updates.</li>
@@ -56,8 +63,9 @@
       stand-in names. Photos themselves are never sent. What those companies keep is set by your account with
       them.</li>
   </ul>
-  <p>Search understanding with Apple Intelligence runs on Apple's on-device model. esoji for iPhone sends nothing
-  else anywhere: no photos, no index, no usage data, no crash reports.</p>
+  <p>Search understanding with Apple Intelligence uses the on-device model. Face grouping compares numerical
+  representations of faces locally. The app does not save the cropped face images, send face data to a server,
+  identify anyone across devices or use the data for advertising.</p>
 
   <h2>What esoji changes</h2>
   <p>esoji only changes your library when you ask: it can favorite photos and add them to albums, and it hides or
@@ -71,7 +79,12 @@
   choose to send); that's covered by <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
 
   <h2>Deleting your data</h2>
-  <p>Delete the app and everything esoji stored is deleted with it. On Mac, Settings → Privacy also deletes your
+  <p>On iPhone and iPad, change or revoke access in Settings → Apps → esoji → Photos. Limiting access
+  stops esoji reading unselected items but may leave earlier index entries, including face representations,
+  on your device. Removing a photo from the library while full access is enabled lets esoji update its index
+  on the next scan. To clear the whole local index, face groups, cached places and preferences, delete
+  the app rather than offloading it. This does not undo changes you made in Apple Photos.</p>
+  <p>On Mac, Settings → Privacy also deletes your
   chats or all of esoji's data, and hiding a photo in esoji deletes everything it worked out from that photo.</p>
 
   <h2>Children</h2>
@@ -83,6 +96,7 @@
 
   <footer>
     <a href="./">esoji</a>
+    <a href="support.html">Support</a>
     <a href="https://github.com/santekotturi/esoji/issues/new">Report a problem</a>
     <span>Made by Sante Kotturi</span>
   </footer>
