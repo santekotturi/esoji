@@ -5,6 +5,10 @@ worth keeping. esoji runs on Mac, iPhone and iPad. Search and photo indexing run
 
 [Download for Mac](https://github.com/santekotturi/esoji/releases/latest/download/esoji.dmg) · [Website](https://santekotturi.github.io/esoji/) · [Privacy](https://santekotturi.github.io/esoji/privacy.html) · [Support](https://santekotturi.github.io/esoji/support.html)
 
+https://github.com/user-attachments/assets/1db1dddc-08d8-46f9-b8be-deecd32ecafa
+
+[Watch the demo on the website](https://santekotturi.github.io/esoji/#demo) · [Watch in portrait](https://santekotturi.github.io/esoji/demo/esoji-demo-9x16.mp4)
+
 Open the signed Mac download and drag esoji to Applications. For iOS, see the
 [iPhone and iPad build instructions](iPhone/README.md#build-and-install).
 
