@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+  <key>CFBundleName</key><string>esoji</string>
+  <key>CFBundleDisplayName</key><string>esoji</string>
+  <key>CFBundleExecutable</key><string>$(EXECUTABLE_NAME)</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleIconName</key><string>AppIcon</string>
+  <key>CFBundleShortVersionString</key><string>$(MARKETING_VERSION)</string>
+  <key>CFBundleVersion</key><string>$(CURRENT_PROJECT_VERSION)</string>
+  <!-- The git commit it was built from (release.sh and build-app.sh pass it), shown in About esoji and the log -->
+  <key>EsojiCommit</key><string>$(ESOJI_GIT_COMMIT)</string>
+  <key>LSMinimumSystemVersion</key><string>26.0</string>
+  <key>LSApplicationCategoryType</key><string>public.app-category.photography</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <!-- Debug builds run the search worker from this checkout; Release builds carry their own (empty here) -->
+  <key>LibraryRepoRoot</key><string>$(ESOJI_REPO_ROOT)</string>
+  <key>NSPhotoLibraryUsageDescription</key><string>esoji indexes your photos so you can search them, make albums and favorite the best ones. It never deletes, hides or edits a photo on its own.</string>
+  <key>NSAppleEventsUsageDescription</key><string>esoji asks Photos to show a photo when you choose Show in Photos.</string>
+</dict></plist>

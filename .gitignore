@@ -1,0 +1,47 @@
+build/
+Probe/.build/
+reports/
+.DS_Store
+data/
+cache/
+.venv/
+__pycache__/
+.build/
+
+
+# The demo video's web encodes (made from video/out by ffmpeg); they go to the public download repo, not this one
+public/demo/
+.claude/worktrees/
+
+# Local signing, credentials and generated build products
+.env
+.env.*
+*.p8
+*.p12
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+*.cer
+*.xcarchive/
+*.ipa
+*.dmg
+*.aar
+*.mlpackage/
+*.mlmodelc/
+*.pt
+*.safetensors
+*.sqlite*
+*.db
+*.log
+*.xcuserstate
+xcuserdata/
+DerivedData/
+.pytest_cache/
+
+# Local photo libraries, evaluation exports and private captures
+*.photoslibrary/
+*.photolibrary/
+*.xcresult/
+docs/screenshots/
+*.xcuserdatad/

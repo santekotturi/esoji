@@ -1,0 +1,40 @@
+[project]
+name = "taste"
+version = "0.1.0"
+description = "Library: a taste model learned from your Photos favorites"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy",
+  "pandas",
+  "pyarrow",
+  "scikit-learn",
+  "typer",
+  "joblib",
+  "mcp>=2.3.0",
+  # image and text embeddings (EmbeddingGemma 2)
+  "sentence-transformers>=6.1.0",
+  "transformers>=5.20.2",
+  "torch>=2.14.1",
+  "torchvision>=0.29.1",
+  "pillow>=13.0.0",
+  # local language and vision models on Apple Silicon: search planner (Qwen), captions and eval grader (MiniCPM-V)
+  "mlx-lm",
+  "mlx-vlm>=0.7.9",
+  "opencv-python>=5.0",
+]
+
+[project.optional-dependencies]
+eval = []   # kept so `--extra eval` still works; MLX is now a regular dependency
+
+[dependency-groups]
+dev = ["pytest"]
+
+[project.scripts]
+taste = "taste.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/taste"]

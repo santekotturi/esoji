@@ -1,0 +1,118 @@
+name: Esoji
+options:
+  deploymentTarget:
+    iOS: "27.0"
+  createIntermediateGroups: true
+  # XcodeGen 2.46 embeds ExtensionKit through the build products symlink. During archive
+  # Xcode validates the resolved app wrapper instead. Copy directly into its Extensions folder.
+  postGenCommand: |
+    sed -i '' '/dstPath = "$(EXTENSIONS_FOLDER_PATH)";/ {
+      s/$(EXTENSIONS_FOLDER_PATH)/Extensions/
+      n
+      s/dstSubfolderSpec = 16;/dstSubfolderSpec = 1;/
+    }' Esoji.xcodeproj/project.pbxproj
+settings:
+  base:
+    ESOJI_SIGN_STYLE: Automatic
+    ESOJI_SIGN_IDENTITY: Apple Development
+packages:
+  SwiftTransformers:
+    url: https://github.com/huggingface/swift-transformers
+    from: 1.3.0
+  # esoji's index, search and ranking, shared with the Mac (Core/, parity-tested against taste/src/taste).
+  EsojiCore:
+    path: ../Core
+targets:
+  Esoji:
+    type: application
+    platform: iOS
+    sources:
+      - Esoji
+      # The Mac app's icon (Icon Composer, light/dark/tinted), shared as is.
+      - path: ../design/AppIcon.icon
+        createIntermediateGroups: false
+        buildPhase: resources
+    entitlements:
+      path: Esoji/Esoji.entitlements
+      properties:
+        com.apple.security.application-groups: [group.com.santekotturi.esoji]
+    dependencies:
+      - target: ModelAssets
+        embed: true
+      - package: SwiftTransformers
+        product: Tokenizers
+      - package: EsojiCore
+      - sdk: Accelerate.framework
+      - sdk: CoreML.framework
+      - sdk: BackgroundTasks.framework
+    info:
+      path: Esoji/Info.plist
+      properties:
+        BAAppGroupID: group.com.santekotturi.esoji
+        BAHasManagedAssetPacks: true
+        BAUsesAppleHosting: true
+        CFBundleDisplayName: esoji
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSRequiresIPhoneOS: true
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations:
+          [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad:
+          [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft,
+           UIInterfaceOrientationLandscapeRight]
+        # Overnight indexing: a BGProcessingTask (charging, idle). Info.plist keys only; no entitlement needed.
+        UIBackgroundModes: [processing]
+        BGTaskSchedulerPermittedIdentifiers: [com.santekotturi.esoji.index]
+        PHPhotoLibraryPreventAutomaticLimitedAccessAlert: true
+        # Only HTTPS (the model download) and Apple's own APIs: exempt, so no export compliance questions per build.
+        ITSAppUsesNonExemptEncryption: false
+        NSPhotoLibraryUsageDescription: "esoji shows your photos and indexes them on this device so you can search them. When you ask, it favorites photos and adds them to albums. It hides and deletes only the photos you confirm: hiding in Remove a Person, deleting in Duplicates, Similar Shots and Remove a Person (iOS asks you too, and deleted photos stay in Recently Deleted for 30 days). esoji never edits or uploads a photo."
+    # The explicit App ID (com.santekotturi.esoji) exists since 1.0's TestFlight; capabilities such as
+    # com.apple.developer.kernel.increased-memory-limit can be added to it later without changing the id.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.santekotturi.esoji
+        PRODUCT_NAME: Esoji
+        DEVELOPMENT_TEAM: KC92ZBW4T5
+        CODE_SIGN_STYLE: $(ESOJI_SIGN_STYLE)
+        CODE_SIGN_IDENTITY: $(ESOJI_SIGN_IDENTITY)
+        PROVISIONING_PROFILE_SPECIFIER: $(ESOJI_APP_PROFILE)
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_VERSION: "5.0"
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        ENABLE_USER_SCRIPT_SANDBOXING: YES
+
+  ModelAssets:
+    type: extensionkit-extension
+    platform: iOS
+    sources: [ModelAssets]
+    info:
+      path: ModelAssets/Info.plist
+      properties:
+        CFBundleDisplayName: esoji Model Assets
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        EXAppExtensionAttributes:
+          EXExtensionPointIdentifier: com.apple.background-asset-downloader-extension
+    entitlements:
+      path: ModelAssets/ModelAssets.entitlements
+      properties:
+        com.apple.security.application-groups: [group.com.santekotturi.esoji]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.santekotturi.esoji.ModelAssets
+        DEVELOPMENT_TEAM: KC92ZBW4T5
+        CODE_SIGN_STYLE: $(ESOJI_SIGN_STYLE)
+        CODE_SIGN_IDENTITY: $(ESOJI_SIGN_IDENTITY)
+        PROVISIONING_PROFILE_SPECIFIER: $(ESOJI_EXTENSION_PROFILE)
+        SWIFT_VERSION: "5.0"
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SKIP_INSTALL: YES
+        APPLICATION_EXTENSION_API_ONLY: YES

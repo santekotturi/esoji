@@ -1,0 +1,13 @@
+{"type":"thread.started","thread_id":"00000000-0000-7000-8000-000000000003"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"I’ll list the available tool names, then search for “sunset,” call the broken tool, and show S1."}}
+{"type":"item.completed","item":{"id":"item_1","type":"reasoning","text":"**Listing tool namespaces and names**"}}
+{"type":"item.completed","item":{"id":"item_2","type":"agent_message","text":"functions.exec\nfunctions.wait\nfunctions.request_user_input\nfunctions.request_user_input_async\ncollaboration.followup_task\ncollaboration.interrupt_agent\ncollaboration.list_agents\ncollaboration.send_message\ncollaboration.spawn_agent\ncollaboration.wait_agent\ntools.apply_patch\ntools.clock__curr_time\ntools.list_mcp_resource_templates\ntools.list_mcp_resources\ntools.mcp__library__broken\ntools.mcp__library__search\ntools.mcp__library__show\ntools.read_mcp_resource\n"}}
+{"type":"item.started","item":{"id":"item_3","type":"mcp_tool_call","server":"library","tool":"search","arguments":{"text":"sunset"},"result":null,"error":null,"status":"in_progress"}}
+{"type":"item.completed","item":{"id":"item_3","type":"mcp_tool_call","server":"library","tool":"search","arguments":{"text":"sunset"},"result":{"content":[{"type":"text","text":"{\"set\": \"S1\", \"count\": 3, \"conv\": \"conv-123\"}"}],"structured_content":{"result":"{\"set\": \"S1\", \"count\": 3, \"conv\": \"conv-123\"}"}},"error":null,"status":"completed"}}
+{"type":"item.started","item":{"id":"item_4","type":"mcp_tool_call","server":"library","tool":"broken","arguments":{},"result":null,"error":null,"status":"in_progress"}}
+{"type":"item.completed","item":{"id":"item_4","type":"mcp_tool_call","server":"library","tool":"broken","arguments":{},"result":{"content":[{"type":"text","text":"Error executing tool broken"}],"structured_content":null},"error":null,"status":"failed"}}
+{"type":"item.started","item":{"id":"item_5","type":"mcp_tool_call","server":"library","tool":"show","arguments":{"set":"S1"},"result":null,"error":null,"status":"in_progress"}}
+{"type":"item.completed","item":{"id":"item_5","type":"mcp_tool_call","server":"library","tool":"show","arguments":{"set":"S1"},"result":{"content":[{"type":"text","text":"{\"shown\": 3}"}],"structured_content":{"result":"{\"shown\": 3}"}},"error":null,"status":"completed"}}
+{"type":"item.completed","item":{"id":"item_6","type":"agent_message","text":"Searched for “sunset,” called the broken tool (which returned an error), and showed S1 with 3 photos."}}
+{"type":"turn.completed","usage":{"input_tokens":100167,"cached_input_tokens":81920,"cache_write_input_tokens":0,"output_tokens":377,"reasoning_output_tokens":24}}

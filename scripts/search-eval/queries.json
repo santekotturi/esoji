@@ -1,0 +1,1453 @@
+{
+ "today": "2026-11-15",
+ "refine_runs": 3,
+ "queries": [
+  {
+   "id": "obj-dog",
+   "type": "object",
+   "q": "a dog",
+   "truth": {
+    "cats": [
+     "dog"
+    ]
+   },
+   "note": "photos with a dog (COCO instance annotations)"
+  },
+  {
+   "id": "obj-cat",
+   "type": "object",
+   "q": "cat",
+   "truth": {
+    "cats": [
+     "cat"
+    ]
+   },
+   "note": "photos with a cat (COCO instance annotations)"
+  },
+  {
+   "id": "obj-horse",
+   "type": "object",
+   "q": "horses",
+   "truth": {
+    "cats": [
+     "horse"
+    ]
+   },
+   "note": "photos with a horse (COCO instance annotations)"
+  },
+  {
+   "id": "obj-sheep",
+   "type": "object",
+   "q": "sheep",
+   "truth": {
+    "cats": [
+     "sheep"
+    ]
+   },
+   "note": "photos with a sheep (COCO instance annotations)"
+  },
+  {
+   "id": "obj-cow",
+   "type": "object",
+   "q": "cows",
+   "truth": {
+    "cats": [
+     "cow"
+    ]
+   },
+   "note": "photos with a cow (COCO instance annotations)"
+  },
+  {
+   "id": "obj-elephant",
+   "type": "object",
+   "q": "elephant",
+   "truth": {
+    "cats": [
+     "elephant"
+    ]
+   },
+   "note": "photos with a elephant (COCO instance annotations)"
+  },
+  {
+   "id": "obj-bear",
+   "type": "object",
+   "q": "a bear",
+   "truth": {
+    "cats": [
+     "bear"
+    ]
+   },
+   "note": "photos with a bear (COCO instance annotations)"
+  },
+  {
+   "id": "obj-teddy-bear",
+   "type": "object",
+   "q": "teddy bear",
+   "truth": {
+    "cats": [
+     "teddy bear"
+    ]
+   },
+   "note": "photos with a teddy bear (COCO instance annotations)"
+  },
+  {
+   "id": "obj-zebra",
+   "type": "object",
+   "q": "zebras",
+   "truth": {
+    "cats": [
+     "zebra"
+    ]
+   },
+   "note": "photos with a zebra (COCO instance annotations)"
+  },
+  {
+   "id": "obj-giraffe",
+   "type": "object",
+   "q": "giraffe",
+   "truth": {
+    "cats": [
+     "giraffe"
+    ]
+   },
+   "note": "photos with a giraffe (COCO instance annotations)"
+  },
+  {
+   "id": "obj-bird",
+   "type": "object",
+   "q": "birds",
+   "truth": {
+    "cats": [
+     "bird"
+    ]
+   },
+   "note": "photos with a bird (COCO instance annotations)"
+  },
+  {
+   "id": "obj-bus",
+   "type": "object",
+   "q": "a bus",
+   "truth": {
+    "cats": [
+     "bus"
+    ]
+   },
+   "note": "photos with a bus (COCO instance annotations)"
+  },
+  {
+   "id": "obj-train",
+   "type": "object",
+   "q": "train",
+   "truth": {
+    "cats": [
+     "train"
+    ]
+   },
+   "note": "photos with a train (COCO instance annotations)"
+  },
+  {
+   "id": "obj-airplane",
+   "type": "object",
+   "q": "airplane",
+   "truth": {
+    "cats": [
+     "airplane"
+    ]
+   },
+   "note": "photos with a airplane (COCO instance annotations)"
+  },
+  {
+   "id": "obj-boat",
+   "type": "object",
+   "q": "boats",
+   "truth": {
+    "cats": [
+     "boat"
+    ]
+   },
+   "note": "photos with a boat (COCO instance annotations)"
+  },
+  {
+   "id": "obj-bicycle",
+   "type": "object",
+   "q": "bicycle",
+   "truth": {
+    "cats": [
+     "bicycle"
+    ]
+   },
+   "note": "photos with a bicycle (COCO instance annotations)"
+  },
+  {
+   "id": "obj-motorcycle",
+   "type": "object",
+   "q": "motorcycle",
+   "truth": {
+    "cats": [
+     "motorcycle"
+    ]
+   },
+   "note": "photos with a motorcycle (COCO instance annotations)"
+  },
+  {
+   "id": "obj-truck",
+   "type": "object",
+   "q": "truck",
+   "truth": {
+    "cats": [
+     "truck"
+    ]
+   },
+   "note": "photos with a truck (COCO instance annotations)"
+  },
+  {
+   "id": "obj-fire-hydrant",
+   "type": "object",
+   "q": "fire hydrant",
+   "truth": {
+    "cats": [
+     "fire hydrant"
+    ]
+   },
+   "note": "photos with a fire hydrant (COCO instance annotations)"
+  },
+  {
+   "id": "obj-stop-sign",
+   "type": "object",
+   "q": "stop sign",
+   "truth": {
+    "cats": [
+     "stop sign"
+    ]
+   },
+   "note": "photos with a stop sign (COCO instance annotations)"
+  },
+  {
+   "id": "obj-umbrella",
+   "type": "object",
+   "q": "umbrellas",
+   "truth": {
+    "cats": [
+     "umbrella"
+    ]
+   },
+   "note": "photos with a umbrella (COCO instance annotations)"
+  },
+  {
+   "id": "obj-kite",
+   "type": "object",
+   "q": "kites",
+   "truth": {
+    "cats": [
+     "kite"
+    ]
+   },
+   "note": "photos with a kite (COCO instance annotations)"
+  },
+  {
+   "id": "obj-surfboard",
+   "type": "object",
+   "q": "surfboard",
+   "truth": {
+    "cats": [
+     "surfboard"
+    ]
+   },
+   "note": "photos with a surfboard (COCO instance annotations)"
+  },
+  {
+   "id": "obj-skateboard",
+   "type": "object",
+   "q": "skateboard",
+   "truth": {
+    "cats": [
+     "skateboard"
+    ]
+   },
+   "note": "photos with a skateboard (COCO instance annotations)"
+  },
+  {
+   "id": "obj-tennis-racket",
+   "type": "object",
+   "q": "tennis",
+   "truth": {
+    "cats": [
+     "tennis racket"
+    ]
+   },
+   "note": "photos with a tennis racket (COCO instance annotations)"
+  },
+  {
+   "id": "obj-frisbee",
+   "type": "object",
+   "q": "frisbee",
+   "truth": {
+    "cats": [
+     "frisbee"
+    ]
+   },
+   "note": "photos with a frisbee (COCO instance annotations)"
+  },
+  {
+   "id": "obj-pizza",
+   "type": "object",
+   "q": "pizza",
+   "truth": {
+    "cats": [
+     "pizza"
+    ]
+   },
+   "note": "photos with a pizza (COCO instance annotations)"
+  },
+  {
+   "id": "obj-cake",
+   "type": "object",
+   "q": "cake",
+   "truth": {
+    "cats": [
+     "cake"
+    ]
+   },
+   "note": "photos with a cake (COCO instance annotations)"
+  },
+  {
+   "id": "obj-donut",
+   "type": "object",
+   "q": "donuts",
+   "truth": {
+    "cats": [
+     "donut"
+    ]
+   },
+   "note": "photos with a donut (COCO instance annotations)"
+  },
+  {
+   "id": "obj-banana",
+   "type": "object",
+   "q": "bananas",
+   "truth": {
+    "cats": [
+     "banana"
+    ]
+   },
+   "note": "photos with a banana (COCO instance annotations)"
+  },
+  {
+   "id": "obj-broccoli",
+   "type": "object",
+   "q": "broccoli",
+   "truth": {
+    "cats": [
+     "broccoli"
+    ]
+   },
+   "note": "photos with a broccoli (COCO instance annotations)"
+  },
+  {
+   "id": "obj-sandwich",
+   "type": "object",
+   "q": "sandwich",
+   "truth": {
+    "cats": [
+     "sandwich"
+    ]
+   },
+   "note": "photos with a sandwich (COCO instance annotations)"
+  },
+  {
+   "id": "obj-hot-dog",
+   "type": "object",
+   "q": "hot dog",
+   "truth": {
+    "cats": [
+     "hot dog"
+    ]
+   },
+   "note": "photos with a hot dog (COCO instance annotations)"
+  },
+  {
+   "id": "obj-laptop",
+   "type": "object",
+   "q": "laptop",
+   "truth": {
+    "cats": [
+     "laptop"
+    ]
+   },
+   "note": "photos with a laptop (COCO instance annotations)"
+  },
+  {
+   "id": "obj-tv",
+   "type": "object",
+   "q": "a tv",
+   "truth": {
+    "cats": [
+     "tv"
+    ]
+   },
+   "note": "photos with a tv (COCO instance annotations)"
+  },
+  {
+   "id": "obj-clock",
+   "type": "object",
+   "q": "clock",
+   "truth": {
+    "cats": [
+     "clock"
+    ]
+   },
+   "note": "photos with a clock (COCO instance annotations)"
+  },
+  {
+   "id": "obj-toilet",
+   "type": "object",
+   "q": "toilet",
+   "truth": {
+    "cats": [
+     "toilet"
+    ]
+   },
+   "note": "photos with a toilet (COCO instance annotations)"
+  },
+  {
+   "id": "obj-bed",
+   "type": "object",
+   "q": "bed",
+   "truth": {
+    "cats": [
+     "bed"
+    ]
+   },
+   "note": "photos with a bed (COCO instance annotations)"
+  },
+  {
+   "id": "obj-couch",
+   "type": "object",
+   "q": "couch",
+   "truth": {
+    "cats": [
+     "couch"
+    ]
+   },
+   "note": "photos with a couch (COCO instance annotations)"
+  },
+  {
+   "id": "obj-refrigerator",
+   "type": "object",
+   "q": "refrigerator",
+   "truth": {
+    "cats": [
+     "refrigerator"
+    ]
+   },
+   "note": "photos with a refrigerator (COCO instance annotations)"
+  },
+  {
+   "id": "obj-vase",
+   "type": "object",
+   "q": "vase",
+   "truth": {
+    "cats": [
+     "vase"
+    ]
+   },
+   "note": "photos with a vase (COCO instance annotations)"
+  },
+  {
+   "id": "obj-skis",
+   "type": "object",
+   "q": "skiing",
+   "truth": {
+    "cats": [
+     "skis"
+    ]
+   },
+   "note": "photos with a skis (COCO instance annotations)"
+  },
+  {
+   "id": "obj-snowboard",
+   "type": "object",
+   "q": "snowboarding",
+   "truth": {
+    "cats": [
+     "snowboard"
+    ]
+   },
+   "note": "photos with a snowboard (COCO instance annotations)"
+  },
+  {
+   "id": "obj-baseball",
+   "type": "object",
+   "q": "baseball",
+   "truth": {
+    "any_cats": [
+     "baseball bat",
+     "baseball glove"
+    ]
+   },
+   "note": "baseball bat or glove (COCO instance annotations)"
+  },
+  {
+   "id": "scene-beach",
+   "type": "scene",
+   "q": "beach",
+   "truth": {
+    "scene": "beach"
+   },
+   "note": "scene 'beach' (2+ of 5 COCO captions)"
+  },
+  {
+   "id": "scene-snow",
+   "type": "scene",
+   "q": "snow",
+   "truth": {
+    "scene": "snow"
+   },
+   "note": "scene 'snow' (2+ of 5 COCO captions)"
+  },
+  {
+   "id": "scene-kitchen",
+   "type": "scene",
+   "q": "kitchen",
+   "truth": {
+    "scene": "kitchen"
+   },
+   "note": "scene 'kitchen' (2+ of 5 COCO captions)"
+  },
+  {
+   "id": "scene-bathroom",
+   "type": "scene",
+   "q": "bathroom",
+   "truth": {
+    "scene": "bathroom"
+   },
+   "note": "scene 'bathroom' (2+ of 5 COCO captions)"
+  },
+  {
+   "id": "scene-night",
+   "type": "scene",
+   "q": "at night",
+   "truth": {
+    "scene": "night"
+   },
+   "note": "scene 'night' (2+ of 5 COCO captions)"
+  },
+  {
+   "id": "scene-street",
+   "type": "scene",
+   "q": "city street",
+   "truth": {
+    "scene": "street"
+   },
+   "note": "scene 'street' (2+ of 5 COCO captions)"
+  },
+  {
+   "id": "scene-mountain",
+   "type": "scene",
+   "q": "mountains",
+   "truth": {
+    "scene": "mountain"
+   },
+   "note": "scene 'mountain' (2+ of 5 COCO captions)"
+  },
+  {
+   "id": "scene-water",
+   "type": "scene",
+   "q": "on the water",
+   "truth": {
+    "scene": "water"
+   },
+   "note": "scene 'water' (2+ of 5 COCO captions)"
+  },
+  {
+   "id": "scene-field",
+   "type": "scene",
+   "q": "a grassy field",
+   "truth": {
+    "scene": "field"
+   },
+   "note": "scene 'field' (2+ of 5 COCO captions)"
+  },
+  {
+   "id": "cap-210708",
+   "type": "caption",
+   "q": "a big elephant and its baby splashing in a river",
+   "truth": {
+    "image": 210708
+   },
+   "note": "paraphrase of COCO 210708's captions; that photo should rank first"
+  },
+  {
+   "id": "cap-113403",
+   "type": "caption",
+   "q": "three stuffed bears tucked under a blanket",
+   "truth": {
+    "image": 113403
+   },
+   "note": "paraphrase of COCO 113403's captions; that photo should rank first"
+  },
+  {
+   "id": "cap-147498",
+   "type": "caption",
+   "q": "a flock of birds over an empty beach",
+   "truth": {
+    "image": 147498
+   },
+   "note": "paraphrase of COCO 147498's captions; that photo should rank first"
+  },
+  {
+   "id": "cap-519491",
+   "type": "caption",
+   "q": "tall clock tower with a statue on its top",
+   "truth": {
+    "image": 519491
+   },
+   "note": "paraphrase of COCO 519491's captions; that photo should rank first"
+  },
+  {
+   "id": "cap-20107",
+   "type": "caption",
+   "q": "an old rusty hydrant in front of a painted wall",
+   "truth": {
+    "image": 20107
+   },
+   "note": "paraphrase of COCO 20107's captions; that photo should rank first"
+  },
+  {
+   "id": "cap-563470",
+   "type": "caption",
+   "q": "a woman leaning her head on a baseball bat",
+   "truth": {
+    "image": 563470
+   },
+   "note": "paraphrase of COCO 563470's captions; that photo should rank first"
+  },
+  {
+   "id": "cap-140203",
+   "type": "caption",
+   "q": "a woman carrying her dog next to a milk truck",
+   "truth": {
+    "image": 140203
+   },
+   "note": "paraphrase of COCO 140203's captions; that photo should rank first"
+  },
+  {
+   "id": "cap-354753",
+   "type": "caption",
+   "q": "cars at a red light at night",
+   "truth": {
+    "image": 354753
+   },
+   "note": "paraphrase of COCO 354753's captions; that photo should rank first"
+  },
+  {
+   "id": "cap-8277",
+   "type": "caption",
+   "q": "shredded chicken and broccoli with cheese sauce",
+   "truth": {
+    "image": 8277
+   },
+   "note": "paraphrase of COCO 8277's captions; that photo should rank first"
+  },
+  {
+   "id": "cap-183049",
+   "type": "caption",
+   "q": "a bookshelf full of colorful books and binders",
+   "truth": {
+    "image": 183049
+   },
+   "note": "paraphrase of COCO 183049's captions; that photo should rank first"
+  },
+  {
+   "id": "cap-180560",
+   "type": "caption",
+   "q": "a woman carrying a cake with lit candles",
+   "truth": {
+    "image": 180560
+   },
+   "note": "paraphrase of COCO 180560's captions; that photo should rank first"
+  },
+  {
+   "id": "cap-445602",
+   "type": "caption",
+   "q": "a skier in a white jacket on a snowy slope",
+   "truth": {
+    "image": 445602
+   },
+   "note": "paraphrase of COCO 445602's captions; that photo should rank first"
+  },
+  {
+   "id": "cap-122927",
+   "type": "caption",
+   "q": "two pheasants crossing the road",
+   "truth": {
+    "image": 122927
+   },
+   "note": "paraphrase of COCO 122927's captions; that photo should rank first"
+  },
+  {
+   "id": "cap-246454",
+   "type": "caption",
+   "q": "a girl crouching to pet two dogs",
+   "truth": {
+    "image": 246454
+   },
+   "note": "paraphrase of COCO 246454's captions; that photo should rank first"
+  },
+  {
+   "id": "cap-555005",
+   "type": "caption",
+   "q": "a big dog asleep on a plaid blanket",
+   "truth": {
+    "image": 555005
+   },
+   "note": "paraphrase of COCO 555005's captions; that photo should rank first"
+  },
+  {
+   "id": "cap-145665",
+   "type": "caption",
+   "q": "a guy lying down in a parking space",
+   "truth": {
+    "image": 145665
+   },
+   "note": "paraphrase of COCO 145665's captions; that photo should rank first"
+  },
+  {
+   "id": "cap-544052",
+   "type": "caption",
+   "q": "action figures riding skateboards",
+   "truth": {
+    "image": 544052
+   },
+   "note": "paraphrase of COCO 544052's captions; that photo should rank first"
+  },
+  {
+   "id": "multi-dog-person",
+   "type": "multi",
+   "q": "a dog and a person",
+   "truth": {
+    "cats": [
+     "dog",
+     "person"
+    ]
+   },
+   "note": "every one of ['dog', 'person'] (COCO instance annotations)"
+  },
+  {
+   "id": "multi-cat-bed",
+   "type": "multi",
+   "q": "a cat on a bed",
+   "truth": {
+    "cats": [
+     "cat",
+     "bed"
+    ]
+   },
+   "note": "every one of ['cat', 'bed'] (COCO instance annotations)"
+  },
+  {
+   "id": "multi-umbrella-person",
+   "type": "multi",
+   "q": "people holding umbrellas",
+   "truth": {
+    "cats": [
+     "umbrella",
+     "person"
+    ]
+   },
+   "note": "every one of ['umbrella', 'person'] (COCO instance annotations)"
+  },
+  {
+   "id": "multi-horse-person",
+   "type": "multi",
+   "q": "a man riding a horse",
+   "truth": {
+    "cats": [
+     "horse",
+     "person"
+    ]
+   },
+   "note": "every one of ['horse', 'person'] (COCO instance annotations)"
+  },
+  {
+   "id": "multi-pizza-person",
+   "type": "multi",
+   "q": "people eating pizza",
+   "truth": {
+    "cats": [
+     "pizza",
+     "person"
+    ]
+   },
+   "note": "every one of ['pizza', 'person'] (COCO instance annotations)"
+  },
+  {
+   "id": "multi-bus-car",
+   "type": "multi",
+   "q": "a bus and cars on the road",
+   "truth": {
+    "cats": [
+     "bus",
+     "car"
+    ]
+   },
+   "note": "every one of ['bus', 'car'] (COCO instance annotations)"
+  },
+  {
+   "id": "excl-dog-noperson",
+   "type": "exclusion",
+   "q": "dogs without people",
+   "truth": {
+    "cats": [
+     "dog"
+    ],
+    "not_cats": [
+     "person"
+    ]
+   },
+   "note": "dog, no person"
+  },
+  {
+   "id": "excl-street-nocars",
+   "type": "exclusion",
+   "q": "a street with no cars",
+   "truth": {
+    "scene": "street",
+    "not_cats": [
+     "car",
+     "bus",
+     "truck",
+     "motorcycle"
+    ]
+   },
+   "note": "street scene, no car/bus/truck/motorcycle"
+  },
+  {
+   "id": "excl-beach-nopeople",
+   "type": "exclusion",
+   "q": "beach with no people",
+   "truth": {
+    "scene": "beach",
+    "not_cats": [
+     "person"
+    ]
+   },
+   "note": "beach scene, no person"
+  },
+  {
+   "id": "excl-horse-nopeople",
+   "type": "exclusion",
+   "q": "horses but no people",
+   "truth": {
+    "cats": [
+     "horse"
+    ],
+    "not_cats": [
+     "person"
+    ]
+   },
+   "note": "horse, no person"
+  },
+  {
+   "id": "excl-kitchen-nopeople",
+   "type": "exclusion",
+   "q": "kitchen without people",
+   "truth": {
+    "scene": "kitchen",
+    "not_cats": [
+     "person"
+    ]
+   },
+   "note": "kitchen scene, no person"
+  },
+  {
+   "id": "excl-pizza-nopeople",
+   "type": "exclusion",
+   "q": "pizza with no people",
+   "truth": {
+    "cats": [
+     "pizza"
+    ],
+    "not_cats": [
+     "person"
+    ]
+   },
+   "note": "pizza, no person"
+  },
+  {
+   "id": "excl-cat-nodog",
+   "type": "exclusion",
+   "q": "cats but no dogs",
+   "truth": {
+    "cats": [
+     "cat"
+    ],
+    "not_cats": [
+     "dog"
+    ]
+   },
+   "note": "cat, no dog"
+  },
+  {
+   "id": "excl-elephant-nopeople",
+   "type": "exclusion",
+   "q": "elephants without people",
+   "truth": {
+    "cats": [
+     "elephant"
+    ],
+    "not_cats": [
+     "person"
+    ]
+   },
+   "note": "elephant, no person"
+  },
+  {
+   "id": "date-2025",
+   "type": "date",
+   "q": "2025",
+   "truth": {
+    "date": [
+     "2025-01-01",
+     "2025-12-31"
+    ]
+   },
+   "note": "assigned capture date in 2025"
+  },
+  {
+   "id": "date-2024",
+   "type": "date",
+   "q": "photos from 2024",
+   "truth": {
+    "date": [
+     "2024-01-01",
+     "2024-12-31"
+    ]
+   },
+   "note": "assigned capture date in 2024"
+  },
+  {
+   "id": "date-thisyear",
+   "type": "date",
+   "q": "this year",
+   "truth": {
+    "date": [
+     "2026-01-01",
+     "2026-11-15"
+    ]
+   },
+   "note": "assigned capture date from 2026-01-01 to today (2026-11-15)"
+  },
+  {
+   "id": "date-lastyear",
+   "type": "date",
+   "q": "last year",
+   "truth": {
+    "date": [
+     "2025-01-01",
+     "2025-12-31"
+    ]
+   },
+   "note": "assigned capture date in 2025"
+  },
+  {
+   "id": "date-lastsummer",
+   "type": "date",
+   "q": "last summer",
+   "truth": {
+    "date": [
+     "2026-06-01",
+     "2026-08-31"
+    ]
+   },
+   "note": "assigned capture date Jun-Aug 2026"
+  },
+  {
+   "id": "date-xmas",
+   "type": "date",
+   "q": "christmas 2025",
+   "truth": {
+    "date": [
+     "2025-12-20",
+     "2026-01-01"
+    ]
+   },
+   "note": "assigned capture date 2025-12-20 to 2026-01-01 (the New York trip)"
+  },
+  {
+   "id": "date-dogs-2025",
+   "type": "date",
+   "q": "dogs in 2025",
+   "truth": {
+    "cats": [
+     "dog"
+    ],
+    "date": [
+     "2025-01-01",
+     "2025-12-31"
+    ]
+   },
+   "note": "dog and assigned capture date in 2025"
+  },
+  {
+   "id": "date-beach-lastsummer",
+   "type": "date",
+   "q": "beach last summer",
+   "truth": {
+    "scene": "beach",
+    "date": [
+     "2026-06-01",
+     "2026-08-31"
+    ]
+   },
+   "note": "beach scene, assigned capture date Jun-Aug 2026 (the Barcelona trip)"
+  },
+  {
+   "id": "date-pizza-thisyear",
+   "type": "date",
+   "q": "pizza this year",
+   "truth": {
+    "cats": [
+     "pizza"
+    ],
+    "date": [
+     "2026-01-01",
+     "2026-11-15"
+    ]
+   },
+   "note": "pizza, assigned capture date in 2026"
+  },
+  {
+   "id": "date-snow-feb2025",
+   "type": "date",
+   "q": "snow in February 2025",
+   "truth": {
+    "scene": "snow",
+    "date": [
+     "2025-02-01",
+     "2025-02-28"
+    ]
+   },
+   "note": "snow scene, assigned capture date Feb 2025 (the Zermatt trip)"
+  },
+  {
+   "id": "date-elephant-summer2025",
+   "type": "date",
+   "q": "elephants summer 2025",
+   "truth": {
+    "cats": [
+     "elephant"
+    ],
+    "date": [
+     "2025-06-01",
+     "2025-08-31"
+    ]
+   },
+   "note": "elephant, assigned capture date Jun-Aug 2025 (the Kenya trip)"
+  },
+  {
+   "id": "date-april2025",
+   "type": "date",
+   "q": "April 2025",
+   "truth": {
+    "date": [
+     "2025-04-01",
+     "2025-04-30"
+    ]
+   },
+   "note": "assigned capture date in April 2025 (the Paris trip)"
+  },
+  {
+   "id": "place-paris",
+   "type": "place",
+   "q": "photos from Paris",
+   "truth": {
+    "place": "Paris"
+   },
+   "note": "assigned GPS in Paris"
+  },
+  {
+   "id": "place-tokyo",
+   "type": "place",
+   "q": "Tokyo",
+   "truth": {
+    "place": "Tokyo"
+   },
+   "note": "assigned GPS in Tokyo"
+  },
+  {
+   "id": "place-newyork",
+   "type": "place",
+   "q": "our trip to New York",
+   "truth": {
+    "place": "New York"
+   },
+   "note": "assigned GPS in New York"
+  },
+  {
+   "id": "place-barcelona-beach",
+   "type": "place",
+   "q": "beach in Barcelona",
+   "truth": {
+    "place": "Barcelona",
+    "scene": "beach"
+   },
+   "note": "beach scene and assigned GPS in Barcelona"
+  },
+  {
+   "id": "place-zermatt-snow",
+   "type": "place",
+   "q": "snow in Zermatt",
+   "truth": {
+    "place": "Zermatt",
+    "scene": "snow"
+   },
+   "note": "snow scene and assigned GPS in Zermatt"
+  },
+  {
+   "id": "place-kenya",
+   "type": "place",
+   "q": "safari in Kenya",
+   "truth": {
+    "place": "Nairobi"
+   },
+   "note": "assigned GPS near Nairobi (the safari photos)"
+  },
+  {
+   "id": "place-sf",
+   "type": "place",
+   "q": "San Francisco",
+   "truth": {
+    "place": "San Francisco"
+   },
+   "note": "assigned GPS in San Francisco (home)"
+  },
+  {
+   "id": "place-london",
+   "type": "place",
+   "q": "photos from London",
+   "truth": {
+    "place_absent": "London"
+   },
+   "note": "no photo was taken in London: the place mustn't empty or fake a result"
+  },
+  {
+   "id": "place-japan",
+   "type": "place",
+   "q": "photos from Japan",
+   "truth": {
+    "place": "Tokyo"
+   },
+   "note": "a country: assigned GPS in Japan (every one is in Tokyo)"
+  },
+  {
+   "id": "place-zermatt-skis",
+   "type": "place",
+   "q": "skiing in Zermatt",
+   "truth": {
+    "place": "Zermatt",
+    "cats": [
+     "skis"
+    ]
+   },
+   "note": "a small town and an object: skis and assigned GPS in Zermatt"
+  },
+  {
+   "id": "place-barcelna",
+   "type": "place",
+   "q": "photos from Barcelna",
+   "truth": {
+    "place": "Barcelona"
+   },
+   "note": "misspelt: assigned GPS in Barcelona"
+  },
+  {
+   "id": "place-hallstatt",
+   "type": "place",
+   "q": "photos from Hallstatt",
+   "truth": {
+    "place_absent": "Hallstatt"
+   },
+   "note": "a small town with no photos: mustn't empty or fake a result"
+  },
+  {
+   "id": "place-venice",
+   "type": "place",
+   "q": "photos from Venice",
+   "truth": {
+    "place_absent": "Venice"
+   },
+   "note": "ambiguous (Italy, or Venice in Los Angeles) and no photos either way"
+  },
+  {
+   "id": "place-pizza-newyork",
+   "type": "place",
+   "q": "pizza in New York",
+   "truth": {
+    "place": "New York",
+    "cats": [
+     "pizza"
+    ]
+   },
+   "note": "pizza and assigned GPS in New York"
+  },
+  {
+   "id": "place-elephants-kenya",
+   "type": "place",
+   "q": "elephants in Kenya",
+   "truth": {
+    "place": "Nairobi",
+    "cats": [
+     "elephant"
+    ]
+   },
+   "note": "elephants and assigned GPS near Nairobi"
+  },
+  {
+   "id": "place-paris-april",
+   "type": "place",
+   "q": "photos from Paris in April 2025",
+   "truth": {
+    "place": "Paris",
+    "date": [
+     "2025-04-01",
+     "2025-04-30"
+    ]
+   },
+   "note": "assigned GPS in Paris and assigned capture date in April 2025"
+  },
+  {
+   "id": "place-tokyo-lastyear",
+   "type": "place",
+   "q": "photos from Tokyo last year",
+   "truth": {
+    "place_absent": "Tokyo"
+   },
+   "note": "Tokyo photos are all from 2024: the place and the date together match nothing, so the place mustn't empty the result"
+  },
+  {
+   "id": "neg-submarine",
+   "type": "negative",
+   "q": "a submarine",
+   "truth": {
+    "negative": true
+   },
+   "note": "absent: no chosen photo's captions mention it (select.py ABSENT)"
+  },
+  {
+   "id": "neg-snowleopard",
+   "type": "negative",
+   "q": "snow leopard",
+   "truth": {
+    "negative": true
+   },
+   "note": "absent: no chosen photo's captions mention it (select.py ABSENT)"
+  },
+  {
+   "id": "neg-fireworks",
+   "type": "negative",
+   "q": "fireworks over a city",
+   "truth": {
+    "negative": true
+   },
+   "note": "absent: no chosen photo's captions mention it (select.py ABSENT)"
+  },
+  {
+   "id": "neg-kangaroo",
+   "type": "negative",
+   "q": "kangaroo",
+   "truth": {
+    "negative": true
+   },
+   "note": "absent: no chosen photo's captions mention it (select.py ABSENT)"
+  },
+  {
+   "id": "neg-lighthouse",
+   "type": "negative",
+   "q": "a lighthouse",
+   "truth": {
+    "negative": true
+   },
+   "note": "absent: no chosen photo's captions mention it (select.py ABSENT)"
+  },
+  {
+   "id": "neg-volcano",
+   "type": "negative",
+   "q": "volcano",
+   "truth": {
+    "negative": true
+   },
+   "note": "absent: no chosen photo's captions mention it (select.py ABSENT)"
+  },
+  {
+   "id": "neg-scuba",
+   "type": "negative",
+   "q": "scuba diver",
+   "truth": {
+    "negative": true
+   },
+   "note": "absent: no chosen photo's captions mention it (select.py ABSENT)"
+  },
+  {
+   "id": "neg-jellyfish",
+   "type": "negative",
+   "q": "jellyfish",
+   "truth": {
+    "negative": true
+   },
+   "note": "absent: no chosen photo's captions mention it (select.py ABSENT)"
+  },
+  {
+   "id": "neg-violin",
+   "type": "negative",
+   "q": "someone playing the violin",
+   "truth": {
+    "negative": true
+   },
+   "note": "absent: no chosen photo's captions mention it (select.py ABSENT)"
+  },
+  {
+   "id": "neg-rocket",
+   "type": "negative",
+   "q": "rocket launch",
+   "truth": {
+    "negative": true
+   },
+   "note": "absent: no chosen photo's captions mention it (select.py ABSENT)"
+  },
+  {
+   "id": "neg-penguin",
+   "type": "negative",
+   "q": "penguins",
+   "truth": {
+    "negative": true
+   },
+   "note": "absent: no chosen photo's captions mention it (select.py ABSENT)"
+  },
+  {
+   "id": "neg-camel",
+   "type": "negative",
+   "q": "a camel in the desert",
+   "truth": {
+    "negative": true
+   },
+   "note": "absent: no chosen photo's captions mention it (select.py ABSENT)"
+  },
+  {
+   "id": "talk-doggo",
+   "type": "colloquial",
+   "q": "doggo",
+   "truth": {
+    "cats": [
+     "dog"
+    ]
+   },
+   "note": "typo, slang or a long sentence; truth as for the plain query"
+  },
+  {
+   "id": "talk-giraffs",
+   "type": "colloquial",
+   "q": "giraffs",
+   "truth": {
+    "cats": [
+     "giraffe"
+    ]
+   },
+   "note": "typo, slang or a long sentence; truth as for the plain query"
+  },
+  {
+   "id": "talk-piza",
+   "type": "colloquial",
+   "q": "piza",
+   "truth": {
+    "cats": [
+     "pizza"
+    ]
+   },
+   "note": "typo, slang or a long sentence; truth as for the plain query"
+  },
+  {
+   "id": "talk-kitty",
+   "type": "colloquial",
+   "q": "pics of my kitty",
+   "truth": {
+    "cats": [
+     "cat"
+    ]
+   },
+   "note": "typo, slang or a long sentence; truth as for the plain query"
+  },
+  {
+   "id": "talk-elephants-saw",
+   "type": "colloquial",
+   "q": "that time we saw the elephants",
+   "truth": {
+    "cats": [
+     "elephant"
+    ]
+   },
+   "note": "typo, slang or a long sentence; truth as for the plain query"
+  },
+  {
+   "id": "talk-surfing",
+   "type": "colloquial",
+   "q": "someone surfing a big wave",
+   "truth": {
+    "cats": [
+     "surfboard"
+    ]
+   },
+   "note": "typo, slang or a long sentence; truth as for the plain query"
+  },
+  {
+   "id": "talk-skatebording",
+   "type": "colloquial",
+   "q": "skatebording",
+   "truth": {
+    "cats": [
+     "skateboard"
+    ]
+   },
+   "note": "typo, slang or a long sentence; truth as for the plain query"
+  },
+  {
+   "id": "talk-doubledecker",
+   "type": "colloquial",
+   "q": "the red double decker bus",
+   "truth": {
+    "cats": [
+     "bus"
+    ]
+   },
+   "note": "typo, slang or a long sentence; truth as for the plain query"
+  },
+  {
+   "id": "talk-food-long",
+   "type": "colloquial",
+   "q": "show me all the photos with food on a plate",
+   "truth": {
+    "any_cats": [
+     "pizza",
+     "cake",
+     "donut",
+     "sandwich",
+     "broccoli",
+     "hot dog",
+     "banana"
+    ]
+   },
+   "note": "typo, slang or a long sentence; truth as for the plain query"
+  },
+  {
+   "id": "talk-stopsign-long",
+   "type": "colloquial",
+   "q": "can you find the picture of the stop sign",
+   "truth": {
+    "cats": [
+     "stop sign"
+    ]
+   },
+   "note": "typo, slang or a long sentence; truth as for the plain query"
+  }
+ ]
+}

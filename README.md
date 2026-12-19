@@ -1,15 +1,12 @@
 # esoji
 
-**Find, keep and tidy the photos that matter.** esoji is a Mac app that works on top of Apple Photos: search your
-library in your own words, get suggestions for photos to favorite and albums to make, clear out duplicates, and hide
-photos of someone in one go.
+Search your Apple Photos library in your own words, compare near-duplicates and find pictures
+worth keeping. esoji runs on Mac, iPhone and iPad. Search and photo indexing run on your device.
 
-### [Download esoji for Mac](https://github.com/santekotturi/esoji/releases/latest/download/esoji.dmg)
+[Download for Mac](https://github.com/santekotturi/esoji/releases/latest/download/esoji.dmg) · [Website](https://santekotturi.github.io/esoji/) · [Privacy](https://santekotturi.github.io/esoji/privacy.html) · [Support](https://santekotturi.github.io/esoji/support.html)
 
-Open the download, drag esoji to Applications, then open it from Applications. It's signed and checked by Apple, so it
-opens without warnings.
-
-<p align="center"><img src="https://github.com/santekotturi/esoji/releases/download/screenshots/hero.png" width="860" alt="esoji's main window: photos of mountain sunsets in a grid, with the sidebar on the left and the chat on the right."></p>
+Open the signed Mac download and drag esoji to Applications. For iOS, see the
+[iPhone and iPad build instructions](iPhone/README.md#build-and-install).
 
 ## What it does
 
@@ -24,7 +21,7 @@ opens without warnings.
 </tr>
 </table>
 
-## What you need
+## Mac requirements
 
 - A Mac with Apple silicon (M1 or later) and macOS 26 or later
 - About 6 GB of free space
@@ -40,7 +37,7 @@ goes, and a large library takes a few hours.
 
 ## Private by design
 
-- **Your photos never leave your Mac.** Understanding your pictures (EmbeddingGemma 2 and Apple Vision), search,
+- **Local processing.** Understanding your pictures (EmbeddingGemma 2 and Apple Vision), search,
   suggestions, duplicates and face matching all run on your Mac. No account, no analytics.
 - **With Apple Intelligence, all of it can run on your Mac**: understanding photos, search, refining searches and the
   chat. It works offline after the one-time setup download.
@@ -57,14 +54,45 @@ goes, and a large library takes a few hours.
 The [download page](https://santekotturi.github.io/esoji/#security) has a diagram of what stays on your Mac and what
 Claude Code or Codex see.
 
-## Updates
+## Mac updates
 
 esoji checks for a new version at most once a day and tells you only when there is one. The check asks GitHub for
 the public page of esoji's latest release, with an `esoji/<version>` User-Agent: nothing about you or your photos.
 Turn it off in **Settings → Updates**, or check yourself with **esoji → Check for Updates…**. To update, download again
 and replace the app in Applications. Your settings and index stay.
 
-## Questions or problems
+## Build from source
 
-[Tell us here](https://github.com/santekotturi/esoji/issues/new). Please don't attach screenshots of your own photos
-unless you're happy for them to be public.
+For Mac, use Apple silicon, macOS 26 or later, Xcode 27 and [uv](https://docs.astral.sh/uv/).
+The default build uses ad hoc signing and leaves your installed app alone.
+
+```sh
+gh repo clone santekotturi/esoji
+cd esoji
+(cd taste && uv sync --locked)
+scripts/build-app.sh
+open build/esoji.app
+```
+
+For iPhone and iPad, use the iOS 27 SDK. Run `scripts/bootstrap-face.sh` once and open
+`iPhone/Esoji.xcodeproj` in Xcode. Choose the Esoji scheme and an iOS simulator.
+The [mobile guide](iPhone/README.md#build-and-install) covers local signing and model delivery.
+
+| Directory | Contents |
+| --- | --- |
+| [App](App/) | Mac SwiftUI app, PhotoKit integration and assistant controls |
+| [taste](taste/) | Python worker for search, favorites, suggestions and chat tools |
+| [Core](Core/) | Swift indexing, ranking and search logic with parity tests |
+| [iPhone](iPhone/) | iPhone and iPad app and the on-demand model extension |
+| [schema](schema/) | SQLite schema shared by both platforms |
+
+## Contributing
+
+Read the [contributor guide](CONTRIBUTING.md) for setup, tests and photo safety rules.
+Use [issues](https://github.com/santekotturi/esoji/issues/new) for bugs and ideas.
+For sensitive reports, follow [SECURITY.md](SECURITY.md). Please use synthetic examples.
+
+## License
+
+[MIT](LICENSE) for the original code. See [third-party materials](THIRD_PARTY.md)
+for model sources, licenses, notices and artwork.

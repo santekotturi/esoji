@@ -1,0 +1,41 @@
+name: Source checks
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: macos-26
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@37802adc94f370d6bfd71619e3f0bf239e1f3b78 # v7
+      - name: Select Xcode 27
+        shell: bash
+        run: |
+          for app in /Applications/Xcode*.app; do
+            export DEVELOPER_DIR="$app/Contents/Developer"
+            if xcodebuild -version | grep -q '^Xcode 27'; then
+              echo "DEVELOPER_DIR=$DEVELOPER_DIR" >> "$GITHUB_ENV"
+              exit 0
+            fi
+          done
+          echo "Xcode 27 is required on the macOS runner." >&2
+          exit 1
+      - run: scripts/check-safety.sh --source
+      - run: swift test --package-path Core
+      - run: cd taste && uv run --locked pytest -q
+      - run: scripts/check-codex-events.sh
+      - run: scripts/build-app.sh
+      - name: Build iOS without signing
+        run: |
+          scripts/bootstrap-face.sh
+          scripts/check-safety.sh
+          xcodebuild -project iPhone/Esoji.xcodeproj -scheme Esoji -configuration Release \
+            -destination 'generic/platform=iOS' -derivedDataPath build/ios \
+            -onlyUsePackageVersionsFromResolvedFile CODE_SIGNING_ALLOWED=NO build -quiet

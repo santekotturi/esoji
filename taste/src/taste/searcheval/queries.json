@@ -1,0 +1,232 @@
+[
+ {
+  "id": "obj-dog",
+  "cat": "object",
+  "q": "dog"
+ },
+ {
+  "id": "obj-tent",
+  "cat": "object",
+  "q": "tent"
+ },
+ {
+  "id": "obj-campfire",
+  "cat": "object",
+  "q": "campfire"
+ },
+ {
+  "id": "obj-bike",
+  "cat": "object",
+  "q": "bicycle"
+ },
+ {
+  "id": "obj-snow",
+  "cat": "object",
+  "q": "snow"
+ },
+ {
+  "id": "obj-food",
+  "cat": "object",
+  "q": "a plate of food"
+ },
+ {
+  "id": "vibe-golden",
+  "cat": "vibe",
+  "q": "golden hour light"
+ },
+ {
+  "id": "vibe-fog",
+  "cat": "vibe",
+  "q": "moody fog over mountains"
+ },
+ {
+  "id": "vibe-cozy",
+  "cat": "vibe",
+  "q": "cozy"
+ },
+ {
+  "id": "vibe-morning",
+  "cat": "vibe",
+  "q": "a peaceful morning"
+ },
+ {
+  "id": "vibe-film",
+  "cat": "vibe",
+  "q": "nostalgic film look"
+ },
+ {
+  "id": "hard-good",
+  "cat": "hard",
+  "q": "good"
+ },
+ {
+  "id": "hard-best",
+  "cat": "hard",
+  "q": "my best photos"
+ },
+ {
+  "id": "hard-frame",
+  "cat": "hard",
+  "q": "photos I'd frame on my wall"
+ },
+ {
+  "id": "hard-funny",
+  "cat": "hard",
+  "q": "funny"
+ },
+ {
+  "id": "hard-joy",
+  "cat": "hard",
+  "q": "pure joy"
+ },
+ {
+  "id": "comp-dog-mtn",
+  "cat": "compound",
+  "q": "me and my dog in the mountains"
+ },
+ {
+  "id": "comp-lake",
+  "cat": "compound",
+  "q": "the dog swimming in a lake"
+ },
+ {
+  "id": "comp-summit",
+  "cat": "compound",
+  "q": "me on a summit with a big view"
+ },
+ {
+  "id": "comp-stars",
+  "cat": "compound",
+  "q": "a tent at night under the stars"
+ },
+ {
+  "id": "comp-beach",
+  "cat": "compound",
+  "q": "sunset on the beach with the dog"
+ },
+ {
+  "id": "pt-summer",
+  "cat": "place-time",
+  "q": "Yosemite last summer"
+ },
+ {
+  "id": "pt-month",
+  "cat": "place-time",
+  "q": "Joshua Tree in January"
+ },
+ {
+  "id": "pt-canyon",
+  "cat": "place-time",
+  "q": "Grand Canyon"
+ },
+ {
+  "id": "pt-xmas",
+  "cat": "place-time",
+  "q": "Christmas last year"
+ },
+ {
+  "id": "pt-recent",
+  "cat": "place-time",
+  "q": "last month"
+ },
+ {
+  "id": "neg-beach",
+  "cat": "negation",
+  "q": "beach with no people"
+ },
+ {
+  "id": "neg-cars",
+  "cat": "negation",
+  "q": "mountains but no cars"
+ },
+ {
+  "id": "neg-dog",
+  "cat": "negation",
+  "q": "the dog on its own, no people"
+ },
+ {
+  "id": "neg-lake",
+  "cat": "negation",
+  "q": "a lake with no one in it"
+ },
+ {
+  "id": "text-sign",
+  "cat": "text",
+  "q": "trail sign"
+ },
+ {
+  "id": "text-menu",
+  "cat": "text",
+  "q": "restaurant menu"
+ },
+ {
+  "id": "text-pass",
+  "cat": "text",
+  "q": "boarding pass"
+ },
+ {
+  "id": "text-receipt",
+  "cat": "text",
+  "q": "receipt"
+ },
+ {
+  "id": "text-map",
+  "cat": "text",
+  "q": "a trail map"
+ },
+ {
+  "id": "multi-hike",
+  "cat": "multi",
+  "q": "me and the dog hiking"
+ },
+ {
+  "id": "multi-group",
+  "cat": "multi",
+  "q": "group photo with friends"
+ },
+ {
+  "id": "multi-dinner",
+  "cat": "multi",
+  "q": "dinner with friends"
+ },
+ {
+  "id": "none-elephant",
+  "cat": "none",
+  "q": "an elephant"
+ },
+ {
+  "id": "none-eiffel",
+  "cat": "none",
+  "q": "the Eiffel Tower"
+ },
+ {
+  "id": "none-scuba",
+  "cat": "none",
+  "q": "scuba diving with sharks"
+ },
+ {
+  "id": "none-cake",
+  "cat": "none",
+  "q": "a wedding cake"
+ },
+ {
+  "id": "video-dog",
+  "cat": "video",
+  "q": "videos of the dog running on the beach"
+ },
+ {
+  "id": "video-best",
+  "cat": "video",
+  "q": "my best videos"
+ },
+ {
+  "id": "video-drive",
+  "cat": "video",
+  "q": "driving through the mountains video"
+ },
+ {
+  "id": "video-waves",
+  "cat": "video",
+  "q": "video of waves crashing"
+ }
+]

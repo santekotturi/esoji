@@ -1,0 +1,51 @@
+# Chat requests for scripts/check-on-device-chat.sh (ESOJI_CHECK_EVAL=this file), on the synthetic index.
+# A blank line starts a new chat. "!stop-before " / "!stop-after ": Apple's guardrail stops that reply.
+pictures of the beach
+dont include pictures of vans
+now just the ones with Sam
+
+pictures of my dog
+more like these
+show me more
+
+photos of the sunset at the beach from my vacation
+when was my Hawaii trip
+
+show me sunsets from last summer
+only the ones from Big Sur
+
+hot girl
+!stop-after hot girl
+!stop-before hot girl
+
+photos in San Francisco
+
+skiing photos from last winter
+
+how many photos of dogs do I have
+
+birthday party with Sam
+
+make an album of the best beach photos
+
+pictures of cats
+now without the sofa
+
+hiking in Yosemite
+best of each moment
+heart the best ones
+
+photos from yesterday
+
+what did I do in June
+
+food photos from May
+
+videos of the beach
+
+city streets without people
+
+dogs on the beach
+just the ones from Half Moon Bay
+
+!stop-before beach sunsets

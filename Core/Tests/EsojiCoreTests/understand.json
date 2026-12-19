@@ -1,0 +1,449 @@
+[
+ {
+  "q": "dog on the beach",
+  "plan": {
+   "text": "dog on the beach",
+   "words": [
+    "dog",
+    "beach"
+   ]
+  },
+  "dates": [
+   null,
+   null,
+   "dog on the beach"
+  ]
+ },
+ {
+  "q": "my cat asleep last summer",
+  "plan": {
+   "date_from": "2026-06-01",
+   "date_to": "2026-08-31",
+   "text": "my cat asleep",
+   "words": [
+    "cat",
+    "asleep"
+   ]
+  },
+  "dates": [
+   "2026-06-01",
+   "2026-08-31",
+   "my cat asleep"
+  ]
+ },
+ {
+  "q": "videos of the snow in March",
+  "plan": {
+   "date_from": "2026-03-01",
+   "date_to": "2026-03-31",
+   "kind": "video",
+   "text": "of the snow",
+   "words": [
+    "snow"
+   ]
+  },
+  "dates": [
+   "2026-03-01",
+   "2026-03-31",
+   "videos of the snow"
+  ]
+ },
+ {
+  "q": "Christmas 2024 with Sam",
+  "plan": {
+   "date_from": "2024-12-20",
+   "date_to": "2025-01-01",
+   "people": [
+    "Sam Lee"
+   ],
+   "quality": true
+  },
+  "dates": [
+   "2024-12-20",
+   "2025-01-01",
+   "with sam"
+  ]
+ },
+ {
+  "q": "sunset in yosemite without people",
+  "plan": {
+   "places": [
+    "yosemite"
+   ],
+   "avoid": "people",
+   "text": "sunset in",
+   "words": [
+    "sunset"
+   ]
+  },
+  "dates": [
+   null,
+   null,
+   "sunset in yosemite without people"
+  ]
+ },
+ {
+  "q": "best photos from 2023",
+  "plan": {
+   "date_from": "2023-01-01",
+   "date_to": "2023-12-31",
+   "kind": "photo",
+   "quality": true
+  },
+  "dates": [
+   "2023-01-01",
+   "2023-12-31",
+   "best photos"
+  ]
+ },
+ {
+  "q": "me and my dog at the lake",
+  "plan": {
+   "people": [
+    "Biscuit",
+    "Alex Morgan"
+   ],
+   "text": "and dog at the lake",
+   "words": [
+    "dog",
+    "lake"
+   ]
+  },
+  "dates": [
+   null,
+   null,
+   "me and my dog at the lake"
+  ]
+ },
+ {
+  "q": "screenshots of receipts",
+  "plan": {
+   "kind": "screenshot",
+   "text": "of receipts",
+   "words": [
+    "receipt"
+   ]
+  },
+  "dates": [
+   null,
+   null,
+   "screenshots of receipts"
+  ]
+ },
+ {
+  "q": "favorites",
+  "plan": {
+   "quality": true
+  },
+  "dates": [
+   null,
+   null,
+   "favorites"
+  ]
+ },
+ {
+  "q": "new year's eve 2025 fireworks",
+  "plan": {
+   "date_from": "2024-12-30",
+   "date_to": "2025-01-02",
+   "text": "fireworks",
+   "words": [
+    "firework"
+   ]
+  },
+  "dates": [
+   "2024-12-30",
+   "2025-01-02",
+   "fireworks"
+  ]
+ },
+ {
+  "q": "Sam alone yesterday",
+  "plan": {
+   "date_from": "2026-11-16",
+   "date_to": "2026-11-16",
+   "people": [
+    "Sam Lee"
+   ],
+   "not_people": [
+    "Alex Morgan"
+   ],
+   "quality": true
+  },
+  "dates": [
+   "2026-11-16",
+   "2026-11-16",
+   "sam alone"
+  ]
+ },
+ {
+  "q": "this winter",
+  "plan": {
+   "date_from": "2025-12-01",
+   "date_to": "2026-02-28",
+   "quality": true
+  },
+  "dates": [
+   "2025-12-01",
+   "2026-02-28",
+   ""
+  ]
+ },
+ {
+  "q": "photos from may 2025",
+  "plan": {
+   "date_from": "2025-05-01",
+   "date_to": "2025-05-31",
+   "kind": "photo",
+   "quality": true
+  },
+  "dates": [
+   "2025-05-01",
+   "2025-05-31",
+   "photos"
+  ]
+ },
+ {
+  "q": "beach, no cars and no people",
+  "plan": {
+   "avoid": "cars",
+   "text": "beach, and no people",
+   "words": [
+    "beach",
+    "people"
+   ]
+  },
+  "dates": [
+   null,
+   null,
+   "beach, no cars and no people"
+  ]
+ },
+ {
+  "q": "last week",
+  "plan": {
+   "date_from": "2026-11-10",
+   "date_to": "2026-11-17",
+   "quality": true
+  },
+  "dates": [
+   "2026-11-10",
+   "2026-11-17",
+   ""
+  ]
+ },
+ {
+  "q": "grand canyon hike",
+  "plan": {
+   "places": [
+    "grand canyon"
+   ],
+   "text": "hike",
+   "words": [
+    "hike"
+   ]
+  },
+  "dates": [
+   null,
+   null,
+   "grand canyon hike"
+  ]
+ },
+ {
+  "q": "mountain lake",
+  "plan": {
+   "text": "mountain lake",
+   "words": [
+    "mountain",
+    "lake"
+   ]
+  },
+  "dates": [
+   null,
+   null,
+   "mountain lake"
+  ]
+ },
+ {
+  "q": "paris at night",
+  "plan": {
+   "places": [
+    "paris"
+   ],
+   "text": "at night",
+   "words": [
+    "night"
+   ]
+  },
+  "dates": [
+   null,
+   null,
+   "paris at night"
+  ]
+ },
+ {
+  "q": "selfies in june",
+  "plan": {
+   "date_from": "2026-06-01",
+   "date_to": "2026-06-30",
+   "people": [
+    "Alex Morgan"
+   ],
+   "text": "selfies",
+   "words": [
+    "selfy"
+   ]
+  },
+  "dates": [
+   "2026-06-01",
+   "2026-06-30",
+   "selfies"
+  ]
+ },
+ {
+  "q": "clips from last month",
+  "plan": {
+   "date_from": "2026-10-01",
+   "date_to": "2026-10-31",
+   "kind": "video",
+   "quality": true
+  },
+  "dates": [
+   "2026-10-01",
+   "2026-10-31",
+   "clips"
+  ]
+ },
+ {
+  "q": "nobody in it, foggy forest",
+  "plan": {
+   "avoid": "people",
+   "text": "foggy forest",
+   "words": [
+    "foggy",
+    "forest"
+   ]
+  },
+  "dates": [
+   null,
+   null,
+   "nobody in it, foggy forest"
+  ]
+ },
+ {
+  "q": "Café au lait",
+  "plan": {
+   "text": "café au lait",
+   "words": [
+    "café",
+    "au",
+    "lait"
+   ]
+  },
+  "dates": [
+   null,
+   null,
+   "Café au lait"
+  ]
+ },
+ {
+  "q": "spring 2022 flowers",
+  "plan": {
+   "date_from": "2022-03-01",
+   "date_to": "2022-05-31",
+   "text": "flowers",
+   "words": [
+    "flower"
+   ]
+  },
+  "dates": [
+   "2022-03-01",
+   "2022-05-31",
+   "flowers"
+  ]
+ },
+ {
+  "q": "xmas",
+  "plan": {
+   "date_from": "2025-12-20",
+   "date_to": "2026-01-01",
+   "quality": true
+  },
+  "dates": [
+   "2025-12-20",
+   "2026-01-01",
+   ""
+  ]
+ },
+ {
+  "q": "this month",
+  "plan": {
+   "date_from": "2026-11-01",
+   "date_to": "2026-11-17",
+   "quality": true
+  },
+  "dates": [
+   "2026-11-01",
+   "2026-11-17",
+   ""
+  ]
+ },
+ {
+  "merge": {
+   "text": "Sam at the beach",
+   "avoid": null,
+   "avoids": [],
+   "people": [
+    "Sam Lee"
+   ],
+   "not_people": [],
+   "labels": [],
+   "places": [],
+   "date_from": "2026-06-01",
+   "date_to": "2026-08-31",
+   "kind": null,
+   "quality": false,
+   "sound": null,
+   "words": [
+    "beach"
+   ],
+   "gate_text": "at the beach",
+   "queries": [
+    "a person on a sandy beach"
+   ],
+   "like": [],
+   "exclude": [],
+   "within": [],
+   "favorite": false,
+   "nobody": false,
+   "not_places": []
+  }
+ },
+ {
+  "merge2": {
+   "text": "screenshots of receipts",
+   "avoid": null,
+   "avoids": [],
+   "people": [],
+   "not_people": [],
+   "labels": [],
+   "places": [],
+   "date_from": null,
+   "date_to": null,
+   "kind": "screenshot",
+   "quality": false,
+   "sound": null,
+   "words": [
+    "receipt"
+   ],
+   "gate_text": "of receipts",
+   "queries": [],
+   "like": [],
+   "exclude": [],
+   "within": [],
+   "favorite": false,
+   "nobody": false,
+   "not_places": []
+  }
+ }
+]
